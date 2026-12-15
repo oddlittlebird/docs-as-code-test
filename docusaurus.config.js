@@ -10,7 +10,7 @@ const config = {
   favicon: 'img/favicon.svg',
 
   url: 'https://diana.github.io',
-  baseUrl: '/docs-pipeline-test/',
+  baseUrl: '/docs-as-code-test/',
 
   // A broken link warns during the build instead of stopping the deploy.
   // The link check catches broken links on every pull request.
