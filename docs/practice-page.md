@@ -8,7 +8,7 @@ This page has problems on purpose. In exercise 1, the link check and the spell c
 
 ## Copy your repository address
 
-We will start by opening your repository on GitHub. Click on the **Code** button, e.g. to copy the address. Please note that the address will be shown in a box below the button.
+We will start by opening your repository on GitHub. Click on the **Code** button, for example, to copy the address. Please note that the address is be shown in a box below the button.
 
 For more about repositories, see the [GitHub Docs page on repositories](https://docs.github.com/en/repositories).
 
